@@ -108,6 +108,44 @@ moocode/
 └── assets/           # App icons
 ```
 
+## Business Model
+
+### 🆓 Freemium + Viral Loop
+
+**Free tier:**
+- Encode / decode unlimited messages
+- Chat with up to 3 contacts
+- Standard moo sounds
+
+**MooPro ($2.99/month):**
+- Unlimited contacts & chats
+- Premium cow sound packs (Holstein, Longhorn, Vaca Loca 🐄)
+- Custom moo themes
+- Exclusive sticker packs
+- No ads
+
+**The viral loop is built in:**
+Anyone can *receive* a moo message via WhatsApp or Telegram — but they need the app to decode it. Every shared message is a free acquisition channel.
+
+---
+
+### 🏢 B2B / Niche Opportunities
+
+- **Couples & families** — their own private "moo language"
+- **Escape rooms** — license the moo engine for in-game puzzles
+- **Team fun** — internal messages your boss can't read 😂
+
+---
+
+### 🔌 MooCode API (Developer Tier)
+
+License the moo encoding protocol to developers and game studios:
+- SDK for iOS, Android, Web
+- $19/month per app integration
+- Perfect for escape rooms, ARGs, games with hidden message mechanics
+
+---
+
 ## What's Next (Nova's to-do)
 
 - [ ] Better cow emoji/icon assets
